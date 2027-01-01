@@ -9,7 +9,7 @@ No build step is required. From the repository directory, run `python -m http.se
 ## Files
 
 - `index.html`: semantic static content, styles, structured data and progressive-enhancement JavaScript.
-- `assets/`: owner-provided logos and social preview. The 2048px token master and light-background company logo are retained but not loaded on the page.
+- `assets/`: owner-provided token marks, company logos and social preview. The dark-background company logo is served as the owner-provided WebP; original PNG masters remain in the repository.
 - `llms.txt`: concise project facts and primary sources.
 - `sitemap.xml`, `robots.txt`: crawler discovery files.
 - `LICENSE`: repository license.
@@ -33,13 +33,13 @@ No allocation, circulating supply, sale, price, vesting, test count, launch date
 
 ## Design and accessibility
 
-The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ remain readable without JavaScript. Motion is reduced when requested by the operating system; the canvas pauses off-screen and in hidden tabs. Google Fonts is optional and falls back to system fonts when unavailable. Links and native FAQ disclosures are keyboard accessible.
+The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ remain readable without JavaScript. The architecture animation is an inline SVG stroke animation; card tilt and scroll reveal use transform/opacity only. Motion is disabled or simplified when reduced motion is requested. Google Fonts is optional and falls back to system fonts when unavailable. The FAQ uses native disclosures.
 
 ## Verification and limitations
 
 - GitHub Pages project paths use relative asset URLs; social metadata uses the canonical absolute URL.
 - Company logo PNGs are retained at their original size and lazy-loaded; optimize them to WebP when a binary-capable workflow is available.
-- Browser viewport, Lighthouse, HTML validator and live link checks must be run before release; no scores are claimed here.
+- The latest architecture/timeline/card implementation has not been independently browser-tested in this work session. HTML validation, JSON-LD validation, external link checking, Lighthouse mobile/desktop, keyboard navigation, contrast checks, and viewport checks at 320, 360, 768 and 1440px are **not run**. No Lighthouse scores are claimed.
 - The prior site hardcoded a 250-test count, Python-only architecture and imminent TGE wording. These are removed in favour of source-linked engineering status.
 - The site is informational, not a wallet, exchange or sale portal. The roadmap is not a delivery commitment.
 - On a project Pages site, crawlers use the domain-root robots.txt, not this repository's /SYJ-TOKEN/robots.txt. Submit the sitemap in Search Console and configure the domain-root file separately if needed.
@@ -52,5 +52,11 @@ The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ rema
 - The desktop headline pushed the buttons below the fold at 1440×800.
 - The hero block network drew no connecting lines on wide screens.
 
+## Latest change verification status
+- FAQ HTML and FAQPage JSON-LD were kept unchanged while the page sections were redesigned.
+- The roadmap wording follows `docs/ROADMAP_MASTER.md`: Phases 1–7 historical/completed (Phase 7 completion is scoped to ratio-based difficulty retarget); Phase 11 current/in progress; Phases 12–18 planned. Historical Phases 8–10 remain separately described in the source roadmap.
+- The architecture diagram is conceptual, not a live network view. It describes wallet signing, node checks, mempool pending transactions, proof-of-work mining and parent-linked blocks.
+- No JavaScript framework, external animation library or build step was added.
+
 ## Not yet verified
-Lighthouse scores, HTML validator, screen reader pass, external links, and rendering with Google Fonts loaded.
+HTML validation, JSON-LD validation, external link checking, Lighthouse mobile/desktop, keyboard navigation, contrast, screen-reader behaviour, and visual rendering at 320, 360, 768 and 1440px are **not run** for this revision. No scores are claimed. Browser rendering with Google Fonts loaded is also not verified.
