@@ -54,7 +54,7 @@ The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ rema
 
 ## Official contact information
 
-The public Contact section uses the contact details published at [SAYANJALI NEXUS Contact](https://shalimoosavi.github.io/SAYANJALI_NEXUS/contact/). Company details: SAYANJALI NEXUS PRIVATE LIMITED, Hyderabad, Telangana, India; +91 8008123605, +91 6304225807; info.sayanjali@gmail.com, nexus.sayanjali@gmail.com. Leadership contacts: Syed Ali Hasan Moosavi (Founder), +91 8008123065, WhatsApp https://wa.me/918008123065, shalimoosavi@gmail.com; Hyder Ali Khan (Co-founder), +91 8179418649, WhatsApp https://wa.me/918179418649, khan66ali43@gmail.com. The Organization JSON-LD contactPoint contains the company phones and company emails only. No @syj-token.com addresses, social network destinations or careers email are published here.
+The public Contact section uses the contact details published at [SAYANJALI NEXUS Contact](https://shalimoosavi.github.io/SAYANJALI_NEXUS/contact/). Company details: SAYANJALI NEXUS PRIVATE LIMITED, Hyderabad, Telangana, India; +91 8008123605, +91 6304225807; info.sayanjali@gmail.com, nexus.sayanjali@gmail.com. Leadership contacts: Syed Ali Hasan Moosavi (Founder), +91 8008123605, WhatsApp https://wa.me/918008123605, shalimoosavi@gmail.com; Hyder Ali Khan (Co-founder), +91 8179418649, WhatsApp https://wa.me/918179418649, khan66ali43@gmail.com. The Organization JSON-LD contactPoint contains the company phones and company emails only. No @syj-token.com addresses, social network destinations or careers email are published here.
 
 ## Latest change verification status
 - FAQ HTML and FAQPage JSON-LD were kept unchanged while the page sections were redesigned.
@@ -77,3 +77,7 @@ HTML validation, JSON-LD validation, external link checking, Lighthouse mobile/d
 - The hero network animation and supply counter had been removed; both are restored.
 
 The master roadmap lists Phases 12–15 as planned although Go node code exists. The blockchain roadmap document should be reconciled.
+
+## Fixed after launch
+- The founder phone and WhatsApp number had two digits swapped, so WhatsApp reported it as not registered. Corrected to +91 8008123605.
+- The navigation scrollbar was visible on phones, and the hero network competed with the headline. Both are toned down.
