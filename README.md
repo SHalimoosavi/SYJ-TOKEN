@@ -60,3 +60,9 @@ The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ rema
 
 ## Not yet verified
 HTML validation, JSON-LD validation, external link checking, Lighthouse mobile/desktop, keyboard navigation, contrast, screen-reader behaviour, and visual rendering at 320, 360, 768 and 1440px are **not run** for this revision. No scores are claimed. Browser rendering with Google Fonts loaded is also not verified.
+
+## Found in browser testing of commit 28e56b6 and fixed
+- The architecture diagram labels rendered about 4–5px tall at 320–360px widths. The diagram is now hidden at 600px and below, where the step cards carry the same information.
+- The hero network animation and supply counter had been removed; both are restored.
+
+The master roadmap lists Phases 12–15 as planned although Go node code exists. The blockchain roadmap document should be reconciled.
