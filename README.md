@@ -52,6 +52,10 @@ The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ rema
 - The desktop headline pushed the buttons below the fold at 1440×800.
 - The hero block network drew no connecting lines on wide screens.
 
+## Official contact information
+
+The public Contact section uses the contact details published at [SAYANJALI NEXUS Contact](https://shalimoosavi.github.io/SAYANJALI_NEXUS/contact/). Company details: SAYANJALI NEXUS PRIVATE LIMITED, Hyderabad, Telangana, India; +91 8008123605, +91 6304225807; info.sayanjali@gmail.com, nexus.sayanjali@gmail.com. Leadership contacts: Syed Ali Hasan Moosavi (Founder), +91 8008123065, WhatsApp https://wa.me/918008123065, shalimoosavi@gmail.com; Hyder Ali Khan (Co-founder), +91 8179418649, WhatsApp https://wa.me/918179418649, khan66ali43@gmail.com. The Organization JSON-LD contactPoint contains the company phones and company emails only. No @syj-token.com addresses, social network destinations or careers email are published here.
+
 ## Latest change verification status
 - FAQ HTML and FAQPage JSON-LD were kept unchanged while the page sections were redesigned.
 - The roadmap wording follows `docs/ROADMAP_MASTER.md`: Phases 1–7 historical/completed (Phase 7 completion is scoped to ratio-based difficulty retarget); Phase 11 current/in progress; Phases 12–18 planned. Historical Phases 8–10 remain separately described in the source roadmap.
@@ -60,6 +64,13 @@ The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ rema
 
 ## Not yet verified
 HTML validation, JSON-LD validation, external link checking, Lighthouse mobile/desktop, keyboard navigation, contrast, screen-reader behaviour, and visual rendering at 320, 360, 768 and 1440px are **not run** for this revision. No scores are claimed. Browser rendering with Google Fonts loaded is also not verified.
+
+## Official contacts added (January 2027)
+- Added the company and leadership contact cards from the official SAYANJALI NEXUS Contact page.
+- Added telephone, email and WhatsApp actions using `tel:`, `mailto:` and `wa.me` links.
+- Added company phone numbers and company email addresses to Organization JSON-LD `contactPoint`; personal leadership details remain in the visible Contact section and are not included as company contactPoint values.
+- Added the same company contact details to `llms.txt`.
+- Contact cards use a single-column layout on narrow screens and wrap long email addresses. Source-level checks were run; browser/320px visual testing was not run.
 
 ## Found in browser testing of commit 28e56b6 and fixed
 - The architecture diagram labels rendered about 4–5px tall at 320–360px widths. The diagram is now hidden at 600px and below, where the step cards carry the same information.
