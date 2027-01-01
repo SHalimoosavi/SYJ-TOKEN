@@ -44,3 +44,13 @@ The page uses static HTML, CSS and vanilla JavaScript. Core content and FAQ rema
 - The site is informational, not a wallet, exchange or sale portal. The roadmap is not a delivery commitment.
 - On a project Pages site, crawlers use the domain-root robots.txt, not this repository's /SYJ-TOKEN/robots.txt. Submit the sitemap in Search Console and configure the domain-root file separately if needed.
 - GitHub Actions workflow results are commit-specific; a green workflow is not a production certification.
+
+## Bugs found in browser testing and fixed (January 2027)
+- The square company logo was declared as 1200×630, reserving the wrong space while loading.
+- The company logo was a 1.1 MB PNG for a 240px display; a 480px WebP (about 67 KB) replaces it on the page.
+- The sticky header was 144px tall at 320–360px widths; it is now 90px with a scrolling link row.
+- The desktop headline pushed the buttons below the fold at 1440×800.
+- The hero block network drew no connecting lines on wide screens.
+
+## Not yet verified
+Lighthouse scores, HTML validator, screen reader pass, external links, and rendering with Google Fonts loaded.
