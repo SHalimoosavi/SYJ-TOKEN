@@ -9,6 +9,28 @@ SYJ is the planned native asset of SAYANJALI BLOCKCHAIN, an independent Layer-1 
 - Go is the production-track node; Python is the reference implementation.
 - Current consensus: proof of work. BFT finality is planned, not implemented.
 
+## Official company contacts
+
+SAYANJALI NEXUS PRIVATE LIMITED
+- Location: Hyderabad, Telangana, India
+- Phone: +91 8008123605
+- Phone: +91 6304225807
+- Email: info.sayanjali@gmail.com
+- Email: nexus.sayanjali@gmail.com
+- Contact page: https://shalimoosavi.github.io/SAYANJALI_NEXUS/contact/
+
+## Leadership contacts
+
+Syed Ali Hasan Moosavi — Founder
+- Phone: +91 8008123065
+- WhatsApp: https://wa.me/918008123065
+- Email: shalimoosavi@gmail.com
+
+Hyder Ali Khan — Co-founder
+- Phone: +91 8179418649
+- WhatsApp: https://wa.me/918179418649
+- Email: khan66ali43@gmail.com
+
 ## Sources
 - [Blockchain source](https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN)
 - [Protocol matrix](https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN/blob/main/docs/PROTOCOL_VERSION_MATRIX.md)
