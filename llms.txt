@@ -1,0 +1,16 @@
+# SYJ Token
+
+SYJ is the planned native asset of SAYANJALI BLOCKCHAIN, an independent Layer-1 project developed by SAYANJALI NEXUS PRIVATE LIMITED.
+
+- Status: in development; not production-ready or mainnet-ready.
+- SYJ has not launched. This site does not offer tokens for sale.
+- Protocol maximum supply: 720,000,000 SYJ.
+- Tokenomics: not yet finalised.
+- Go is the production-track node; Python is the reference implementation.
+- Current consensus: proof of work. BFT finality is planned, not implemented.
+
+## Sources
+- [Blockchain source](https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN)
+- [Protocol matrix](https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN/blob/main/docs/PROTOCOL_VERSION_MATRIX.md)
+- [Readiness record](https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN/blob/main/docs/PRODUCTIONIZATION_STATE.md)
+- [Roadmap](https://github.com/SHalimoosavi/SAYANJALI-BLOCKCHAIN/blob/main/docs/ROADMAP_MASTER.md)
